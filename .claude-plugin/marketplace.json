@@ -1,0 +1,14 @@
+{
+  "name": "ardenkeel-usage-burn-guard",
+  "description": "The Ardenkeel marketplace for the single-account usage pacing skill.",
+  "owner": {
+    "name": "Ardenkeel"
+  },
+  "plugins": [
+    {
+      "name": "usage-burn-guard",
+      "source": "./",
+      "description": "Check weekly Claude usage and decide when to start or pause the next work card."
+    }
+  ]
+}

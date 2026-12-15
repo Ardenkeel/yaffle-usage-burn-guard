@@ -1,0 +1,9 @@
+{
+  "name": "usage-burn-guard",
+  "description": "Check weekly Claude usage and decide when to start or pause the next work card.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ardenkeel"
+  },
+  "license": "MIT"
+}
